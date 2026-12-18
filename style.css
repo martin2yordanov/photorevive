@@ -19,3 +19,4 @@ footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
 .button { display: inline-block; background: #4a4fc4; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 10px; margin: 8px 0 4px; }
 .shot { width: 100%; border-radius: 12px; margin: 24px 0 8px; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
 @media (prefers-color-scheme: dark) { :root { --accent: #8b90ff; } }
+.soon { opacity: .75; cursor: default; }
